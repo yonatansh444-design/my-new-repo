@@ -1,2 +1,2 @@
 # my-new-repo
-## for exercise
+ for exercise
